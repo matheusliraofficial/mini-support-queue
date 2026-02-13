@@ -21,7 +21,7 @@ A simple support ticket queue application built with React and TypeScript.
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js v22.12.0
 - npm or yarn
 
 ### Installation
